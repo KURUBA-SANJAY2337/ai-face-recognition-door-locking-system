@@ -2,6 +2,13 @@
 
 🏆 **Patent Published**
 
+- **Title:** DocOnWire: AI-Based Face Recognition Door Unlocking and Monitoring System
+- **Application No.:** 202641013137 A (India)
+- **Filed:** 06 Feb 2026 · **Published:** 20 Feb 2026
+- **Applicant:** QIS College of Engineering & Technology, Ongole, Andhra Pradesh
+- **Inventors:** Meruva Rama, Goli Revanth, Gumma Vyshanavi, **Kuruba Sanjay**, Ponnam Rishi Manjula
+- 📄 [View the published patent application](docs/Patent-Application-202641013137-DocOnWire.jpg)
+
 Real-time, AI-powered door access control that replaces vulnerable lock-and-key systems with secure, hands-free facial authentication.
 
 ## Problem
